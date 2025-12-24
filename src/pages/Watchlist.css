@@ -1,0 +1,143 @@
+.watchlist-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: calc(100vh - 64px);
+}
+
+.watchlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.watchlist-header h1 { font-size: 2rem; color: var(--text-primary); }
+.watchlist-count {
+  background-color: var(--blue);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.watchlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.watchlist-item {
+  background-color: var(--bg-card);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px var(--shadow);
+}
+
+.watchlist-poster { width: 100%; aspect-ratio: 2/3; overflow: hidden; }
+.watchlist-poster img { width: 100%; height: 100%; object-fit: cover; }
+.watchlist-info { padding: 1rem; }
+.watchlist-info h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.watchlist-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.remove-btn {
+  width: 100%;
+  background-color: var(--red);
+  color: white;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.journal-preview {
+  background: rgba(37, 99, 235, 0.1);
+  border-left: 3px solid var(--blue);
+  padding: 0.75rem;
+  margin: 0.75rem 0;
+  border-radius: 4px;
+}
+
+.journal-rating {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.star-filled { color: #fbbf24; }
+.star-empty { color: #444; }
+
+.journal-mood, .journal-mood, .journal-date {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.journal-review {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  margin-top: 0.5rem;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.watchlist-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.edit-btn {
+  flex: 1;
+  background-color: var(--blue);
+  color: white;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.edit-btn:hover { opacity: 0.9; }
+.remove-btn { flex: 1; }
+
+.remove-btn:hover { opacity: 0.9; }
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+}
+
+.empty-icon { font-size: 1.5rem; margin-bottom: 1rem; opacity: 0.5; font-weight: 600; }
+.empty-state h2 { font-size: 1.75rem; margin-bottom: 0.5rem; color: var(--text-primary); }
+.empty-state p { font-size: 1.1rem; color: var(--text-secondary); }
+
+@media (max-width: 768px) {
+  .watchlist-page { padding: 1rem; }
+  .watchlist-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; }
+}

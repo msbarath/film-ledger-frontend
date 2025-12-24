@@ -1,0 +1,82 @@
+.explore-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+  min-height: calc(100vh - 64px);
+}
+
+.explore-header { margin-bottom: 2rem; }
+.explore-header h1 { font-size: 2rem; margin-bottom: 1.5rem; color: var(--text-primary); }
+.category-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.category-tabs button {
+  padding: 0.625rem 1.25rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-card);
+  color: var(--text-secondary);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.category-tabs button:hover { background-color: var(--bg-secondary); }
+.category-tabs button.active {
+  background-color: var(--blue);
+  color: white;
+  border-color: var(--blue);
+}
+
+.search-form { display: flex; gap: 1rem; max-width: 600px; }
+.search-input {
+  flex: 1;
+  padding: 0.875rem 1.25rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+}
+
+.search-input:focus { outline: none; border-color: var(--blue); }
+.search-btn {
+  background-color: var(--blue);
+  color: white;
+  border: none;
+  padding: 0.875rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-btn:hover { background-color: var(--blue-hover); }
+.error-banner {
+  background-color: #fee;
+  color: var(--red);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.section-title { font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--text-primary); }
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.skeleton-card { aspect-ratio: 2/3; border-radius: 8px; background-color: var(--bg-card); }
+
+@media (max-width: 768px) {
+  .explore-page { padding: 1rem; }
+  .search-form { flex-direction: column; }
+  .movies-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; }
+}

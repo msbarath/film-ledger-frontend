@@ -1,0 +1,121 @@
+.journal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.2s;
+}
+
+.journal-modal {
+  background: #1a1a2e;
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 500px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  animation: slideUp 0.3s;
+}
+
+.journal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 32px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.journal-modal h2 {
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+.journal-movie-title {
+  color: #888;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.journal-section {
+  margin-bottom: 25px;
+}
+
+.journal-section label {
+  display: block;
+  color: #fff;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.star-rating {
+  display: flex;
+  gap: 8px;
+  font-size: 32px;
+}
+
+.star {
+  color: #444;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.star.filled {
+  color: #fbbf24;
+}
+
+.star:hover {
+  color: #fbbf24;
+}
+
+.journal-section input[type="date"],
+.journal-section textarea {
+  width: 100%;
+  background: #0f0f1e;
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 12px;
+  color: #fff;
+  font-family: inherit;
+}
+
+.journal-section textarea {
+  resize: vertical;
+}
+
+.journal-save-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.journal-save-btn:hover {
+  transform: translateY(-2px);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
